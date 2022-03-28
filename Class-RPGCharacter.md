@@ -13,8 +13,8 @@ The `RPGCharacter` does not encompass the following since they only require heal
 - Destructable attacks and projectiles.
 
 ******
-## Members
-### Resources
+# Members
+## Resources
 1. Health  
 The primary resource used in the game.  
 Starts with full health and must implement a death function.
