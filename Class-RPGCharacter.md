@@ -5,7 +5,7 @@ The `RPGCharacter` is the base `ACharacter` class that parents all _combat-able_
 - Playable characters and party members (`PartyCharacter` extends `RPGCharacter`)
 - NPCs (not hostile and will not fight, but have behaviours on the receiving side of combat)
 - Enemies (`NPCharacter` extends `RPGCharacter`)
-- Bosses (`BossCharacter` extends `RPGCharacter`)
+- Bosses (`BossCharacter` extends `NPCharacter`)
 
 The `RPGCharacter` does not encompass the following since they only require health and death functionality.
 - Idle creatures
