@@ -6,3 +6,9 @@ Project Echo is an unnamed game prototype I am creating as a side project. I wan
 1. [Game Design Documents](google.com)
 2. [Software Design]
 3. 
+#Design Philosophy
+- Timesharing
+- Character Specialisation
+- Rewarding Skilled Play
+- Make Enemies not boring
+- Musical intetgration with combat
